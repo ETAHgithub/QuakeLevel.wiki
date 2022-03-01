@@ -1,4 +1,4 @@
- [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=_RxLwaYuDig0)](https://youtu.be/RxLwaYuDig0)
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=RxLwaYuDig0)](https://youtu.be/RxLwaYuDig0)
 
 
 VERSION 1 UPDATE: This video showcases the greybox of my 2-D design that was transferred over into Trench Broom and placed into a 3-D setting, while the buildings aren't able to be entered in this Version 1 build, you can see by comparing the original design to the version in Trench Broom, it was converted very accurately, I added another level with the bridges in order to give the map more verticality since it's very symmetrical at the moment. 
